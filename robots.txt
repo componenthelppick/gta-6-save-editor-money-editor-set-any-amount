@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://componenthelppick.github.io/gta-6-save-editor-money-editor-set-any-amount/sitemap.xml
